@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" font-family="Inter, sans-serif" font-size="12" text-anchor="middle">
+  <!-- Styles -->
+  <style>
+    .table { fill: #fff; stroke: #94a3b8; stroke-width: 1.5; }
+    .header { fill: #e2e8f0; font-weight: bold; }
+    .line { stroke: #64748b; stroke-width: 1.5; fill: none; }
+    .text-content { fill: #1e293b; dominant-baseline: middle; }
+    .pk { font-weight: bold; }
+  </style>
+
+  <!-- Table: Users -->
+  <g transform="translate(50, 150)">
+    <rect width="120" height="100" rx="4" class="table"/>
+    <rect width="120" height="25" class="header"/><text x="60" y="14" class="text-content">Users</text>
+    <text x="60" y="40" class="text-content pk">user_id (PK)</text>
+    <text x="60" y="60" class="text-content">username</text>
+    <text x="60" y="80" class="text-content">email</text>
+  </g>
+
+  <!-- Table: Projects -->
+  <g transform="translate(240, 50)">
+    <rect width="120" height="100" rx="4" class="table"/>
+    <rect width="120" height="25" class="header"/><text x="60" y="14" class="text-content">Projects</text>
+    <text x="60" y="40" class="text-content pk">project_id (PK)</text>
+    <text x="60" y="60" class="text-content">name</text>
+    <text x="60" y="80" class="text-content">owner_id (FK)</text>
+  </g>
+
+  <!-- Table: Tasks -->
+  <g transform="translate(430, 150)">
+    <rect width="120" height="120" rx="4" class="table"/>
+    <rect width="120" height="25" class="header"/><text x="60" y="14" class="text-content">Tasks</text>
+    <text x="60" y="40" class="text-content pk">task_id (PK)</text>
+    <text x="60" y="60" class="text-content">title</text>
+    <text x="60" y="80" class="text-content">project_id (FK)</text>
+    <text x="60" y="100" class="text-content">assignee_id (FK)</text>
+  </g>
+
+  <!-- Relationships -->
+  <path d="M 170 200 Q 230 120 240 100" class="line" /> <!-- Users to Projects -->
+  <path d="M 360 100 Q 400 120 430 170" class="line" /> <!-- Projects to Tasks -->
+  <path d="M 170 200 H 430" class="line" /> <!-- Users to Tasks -->
+</svg>
